@@ -104,3 +104,34 @@ uv run pytest tests/test_specific.py::test_name
 - AWS credentials configured in `.aws/credentials` (never version controlled)
 - Agent works with LangGraph, CrewAI, LlamaIndex, or custom frameworks
 - CodeBuild handles container builds (no local Docker required unless using `--local`)
+
+## Git Commit Best Practices
+
+**Format**: `<action> <subject>` on first line, blank line, optional body
+
+**Actions**: add, implement, update, fix, refactor, remove, document
+
+**Structure**:
+```
+<Action> <concise subject without period>
+
+<Optional: 1-2 sentence body explaining why>
+
+🤖 Generated with [Claude Code](https://claude.com/claude-code)
+
+Co-Authored-By: Claude <noreply@anthropic.com>
+```
+
+**Examples**:
+- `Add MCP configuration toolset system`
+- `Implement bootstrap workflow with AWS setup`
+- `Fix credential file permissions`
+- `Update README with security warnings`
+
+**Rules**:
+- Capitalize first word
+- No period at end of subject
+- Subject under 50 chars when possible
+- Body wrapped at 72 chars
+- Focus on what/why, not how
+- Separate logical changes into distinct commits
