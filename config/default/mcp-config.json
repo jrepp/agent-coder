@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "bedrock-agentcore": {
+      "command": "uvx",
+      "args": [
+        "bedrock-agentcore-mcp-server"
+      ],
+      "env": {
+        "AWS_REGION": "${AWS_REGION}",
+        "AWS_PROFILE": "${AWS_PROFILE}",
+        "AGENTCORE_RUNTIME_ID": "${AGENTCORE_RUNTIME_ID}"
+      }
+    }
+  }
+}
