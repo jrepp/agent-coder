@@ -1,0 +1,24 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# AWS credentials and secrets
+.aws/credentials
+.aws/config
+
+# MCP and Claude Code configuration with secrets
+.claude/
+config/**/config.env
+config/**/*.local.json
+
+# Environment files with actual values
+.env
+.env.local
+*.secret.*

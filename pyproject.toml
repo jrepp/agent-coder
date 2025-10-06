@@ -1,0 +1,13 @@
+[project]
+name = "agent-coder"
+version = "0.1.0"
+description = "Bootstrap developers for Claude Code with AWS Bedrock AgentCore"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "bedrock-agentcore-starter-toolkit>=0.1.19",
+]
+
+[tool.uv.scripts]
+bootstrap = "python main.py bootstrap"
+setup-mcp = "python main.py setup-mcp"
